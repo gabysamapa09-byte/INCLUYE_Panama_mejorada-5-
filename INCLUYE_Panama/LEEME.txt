@@ -1,0 +1,19 @@
+INCLUYE PANAMÁ - PASO A PASO
+1. Descomprime la carpeta y ábrela en Visual Studio Code.
+2. Abre index.html con Live Server.
+3. CORREO: en js/app.js escribe tu correo en CORREO_CONTACTO = "".
+   Abre la página con Live Server o publicada (no con doble clic), envía una
+   sugerencia de prueba, abre el correo de FormSubmit (revisa spam) y confirma.
+   Después envía otra: esa ya debe llegar.
+4. Coloca tus archivos autorizados:
+   assets/img/portada.jpg
+   assets/img/infografia.jpg
+   assets/img/video-poster.jpg (opcional)
+   assets/video/actividad.mp4
+   assets/video/orientacion.mp4
+   assets/audio/conceptos.mp3
+5. En index.html reemplaza "[Escribe aquí la transcripción de tu audio.]".
+6. Revisa los recursos, apoyos y preguntas en js/app.js y verifica la normativa.
+7. Publica: sube la carpeta a Netlify, GitHub Pages u otro alojamiento estático.
+
+NOTA: el audio y los videos incluidos son MUESTRAS con voz sintética. Reemplázalos con los mismos nombres y actualiza la transcripción (index.html) y los subtítulos (archivos .vtt).
